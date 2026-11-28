@@ -29,3 +29,10 @@ while True:
         break
     else:
         print(f"AI:你竟然说'{user_input}'，你是{k}吧!")
+
+#如果是复制或下载源代码，并想体验exe效果
+#请确认电脑中是否安装Python
+#若安装，请在终端/命令提示符中输入python -m pip install pyInstaller
+#安装好后，在命令行里 cd 到你代码所在的文件夹，输入以下命令：
+# pyinstaller -F 此文件的名字.py
+#exe文件就在dist文件夹中
